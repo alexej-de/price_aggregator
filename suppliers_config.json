@@ -1,0 +1,17 @@
+{
+  "Supplier_A": {
+    "sku_col": "Артикул",
+    "name_col": "Наименование",
+    "price_col": "Цена"
+  },
+  "Supplier_B": {
+    "sku_col": "Part Number",
+    "name_col": "Product Name",
+    "price_col": "Cost"
+  },
+  "Supplier_C": {
+    "sku_col": "Vendor Code",
+    "name_col": "Title",
+    "price_col": "Price"
+  }
+}
